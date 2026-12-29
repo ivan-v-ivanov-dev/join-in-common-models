@@ -10,7 +10,7 @@ public record EditPostRpPostService(String postIdentity,
                                     boolean hasImage,
                                     boolean hasVideo,
                                     boolean poll,
-                                    String imageIdentity,
+                                    String image,
                                     String youtubeUrl,
                                     String pollQuestion,
                                     List<EditPollOptionRpPostService> pollOptions) {
